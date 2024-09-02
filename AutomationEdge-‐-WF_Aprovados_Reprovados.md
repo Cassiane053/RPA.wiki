@@ -1,0 +1,32 @@
+# Objetivo deste Robô
+
+Este robô tem por objetivo ler uma lista do Excel contendo informações de alunos ...
+
+# Características
+
+| Característica | Descrição |
+|---------------------|----|
+| Quantidade de Robôs | 01 |
+| Quantidade de Workflows | 01 |
+| Complexidade | Baixa |
+| Esforço utilizado (em horas) | 01 hora |
+
+# Variáveis
+
+| Nome | Descrição | Conteúdo |
+|---------------------|----|---|
+| título | Título do livro | A noviça |
+| autor | Nome do autor do livro | Patricia Vittorini |
+| editora | Nome da editora | Coerência |
+| valor | Valor inicial do livro | 59,90 |
+| desconto | Desconto aplicado de acordo com porcentagem definida | 5,99 |
+| descAplicado | Valor final com desconto | 53,90 |
+| status | Status da linha (aplicado "ok" quando verificada) | ok |
+| data | Data do salvamento | 2021-09-02 |
+
+
+
+# Fluxo
+
+![Fluxo RPA Excel](https://private-user-images.githubusercontent.com/36904667/363790642-ff2dd18a-5a25-47cc-b134-fde2cbe6f24a.JPG?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjUzMTE1NTgsIm5iZiI6MTcyNTMxMTI1OCwicGF0aCI6Ii8zNjkwNDY2Ny8zNjM3OTA2NDItZmYyZGQxOGEtNWEyNS00N2NjLWIxMzQtZmRlMmNiZTZmMjRhLkpQRz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA5MDIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwOTAyVDIxMDczOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWMwYzc2MmVjODI5ZmJjODBhZWQ5NzYyNTc1ODk2MWQ5MmY1MjkyNWVlZDVhMjQzNDgwODY1ZWU2YzEzOWUxZjkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.OlSHSbOdfDlNG1s7mAd-Jmy62JpraWypjp-OWGjl__g)
+
