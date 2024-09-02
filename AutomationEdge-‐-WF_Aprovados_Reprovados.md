@@ -1,7 +1,7 @@
 # Objetivo deste Robô
 
 Este robô tem por objetivo ler uma lista do Excel contendo informações de alunos, como nome e valor das notas de cada matéria.
-Após a leitura de todas as matérias, a média é calculada e os alunos com média igual ou menor à 60% são reprovados e os alunos com média maior que 61% são aprovados.
+Após a leitura de todas as matérias, a média é calculada e os alunos com média menor que 70% são reprovados e os alunos com média maior que 70% são aprovados.
 Dois arquivos são gerados ao final, um contendo o nome e notas dos alunos reprovados e outro contendo o nome e notas dos alunos aprovados.
 
 # Características
