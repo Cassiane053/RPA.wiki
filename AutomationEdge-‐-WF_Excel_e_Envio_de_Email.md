@@ -1,6 +1,7 @@
 # Objetivo deste Robô
 
-Este robô tem por objetivo ler uma lista do Excel contendo informações de xx
+Este robô tem por objetivo ler e comparar informações de duas planilhas ("DetalhesFuncionarios" e "DetalhesProjeto") e unir as informações para que sejam lidas e filtradas.
+Após a filtragem, o robô deve calcular o valor do salário base + o valor do bônus a receber (caso faça parte do projeto), salvar em uma nova planilha a ralação de funcionários que receberão o bônus, suas informações gerais e o valor total a receber. Ao final, deve enviar a planilha por e-mail.
 
 # Características
 
@@ -15,15 +16,17 @@ Este robô tem por objetivo ler uma lista do Excel contendo informações de xx
 
 | Nome | Descrição | Conteúdo |
 |---------------------|----|---|
-| StudName | Nome do Estudante | Marcos |
-| RollNo | Número da linha | 1103 |
-| MathsMarks | Nota de Matemática | 10 |
-| ScienceMarks | Nota em Ciências | 9 |
-| ComputerMarks | Nota em Computação | 10 |
-| EnglishMarks | Nota em Inglês | 8 |
-| total | Valor total das notas | 37 |
-| porcentagem | Porcentagem do valor mínimo necessário para passar | 80% |
-
+| FuncNome | Nome do funcionário | Henry |
+| Dept | Departamento do funcionário | Finance |
+| DataNascimento | Data de nascimento do funcionário | 1984/01/19 |
+| Contato | Telefone de Contato do funcionário | 999999999 |
+| Endereco | Endereço do Funcionário | Mira Road |
+| Email | E-mail do funcionário | henry@gmail.com |
+| FuncID | ID do funcionário | 1.0 |
+| MembroDoProjeto | Coluna que define se o funcionário é membro do projeto ou não | Yes / No |
+| Basico | Valor do salário base do funcionário | 2500 |
+| Bonus | Valor do Bônus à somar no salário | 4500 |
+| TotalSalario | Valor total do salário mais o bônus | 7000 |
 
 
 # Fluxo
