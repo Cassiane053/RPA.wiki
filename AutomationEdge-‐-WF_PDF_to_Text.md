@@ -1,6 +1,6 @@
 # Objetivo deste Robô
 
-Este robô tem por objetivo ler um arquivo em PDf, separar suas linhas, identificar as informações buscadas e salvá-las em um novo arquivo de Excel.
+Este robô tem por objetivo ler um arquivo em PDF, separar suas linhas, identificar as informações buscadas e salvá-las em um novo arquivo de Excel.
 
 # Características
 
