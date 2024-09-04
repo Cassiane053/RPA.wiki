@@ -1,5 +1,3 @@
---> Em construção
-
 # Glossário de Automação RPA
 
 Automação Robótica de Processos (RPA) é uma tecnologia que usa robôs de software para automatizar tarefas repetitivas e manuais. Os robôs digitais (bots) interagem com interfaces de programas existentes, imitando ações humanas.
