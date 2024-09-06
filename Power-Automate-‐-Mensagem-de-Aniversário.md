@@ -1,0 +1,25 @@
+# Objetivo deste Robô
+
+Este robô tem por objetivo verificar todos os dias às 08h da manhã uma planilha com os dados dos funcionários e localizar a data de nascimento.
+Se o dia atual coincidir com a data de nascimento (dia e mês), um e-mail é enviado ao funcionário parabenizando-o.
+
+# Características
+
+| Característica | Descrição |
+|---------------------|----|
+| Quantidade de Robôs | 01 |
+| Quantidade de Workflows | 01 |
+| Complexidade | Baixa |
+| Esforço utilizado (em horas) | 30 minutos |
+
+# Variáveis
+
+| Característica | Descrição |
+|---------------------|----|
+| DataAtual | Contém a data do momento da execução |
+
+
+# Fluxo
+
+
+
