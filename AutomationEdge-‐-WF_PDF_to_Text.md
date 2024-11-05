@@ -25,5 +25,5 @@ Este robô tem por objetivo ler um arquivo em PDF, separar suas linhas, identifi
 
 # Fluxo
 
-![Fluxo RPA PDF to Text](https://drive.google.com/file/d/1Y-gY5qhE8vgVlfoTI3T33SQzGJ02h5_T/view?usp=sharing)
+![WF PDF to Text](https://drive.google.com/file/d/1Y-gY5qhE8vgVlfoTI3T33SQzGJ02h5_T/view?usp=sharing)
 
