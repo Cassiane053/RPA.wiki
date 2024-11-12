@@ -23,3 +23,4 @@ Se o dia atual coincidir com a data de nascimento (dia e mês), um e-mail é env
 
 ![WF Mensagem de Aniversario](https://drive.google.com/file/d/1atlPF04PchhNOu8XJ1eJw6jwIXnlJ7Cs/view?usp=sharing)
 
+>Obs: Caso a imagem acima não carregue, acesse aqui: [Imagem 1](https://drive.google.com/file/d/1atlPF04PchhNOu8XJ1eJw6jwIXnlJ7Cs/view?usp=sharing)
