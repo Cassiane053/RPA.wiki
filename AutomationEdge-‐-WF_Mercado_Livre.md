@@ -21,3 +21,5 @@ Não há variáveis neste Workflow, devido todos os passos serem somente de veri
 # Fluxo
 
 ![WF Mercado Livre](https://drive.google.com/file/d/1CmaOl8mpO5Wn5OUQ-tg6Ai46s5_dLh-X/view?usp=sharing)
+
+>Obs: Caso a imagem acima não carregue, acesse aqui: [Imagem 1](https://drive.google.com/file/d/1CmaOl8mpO5Wn5OUQ-tg6Ai46s5_dLh-X/view?usp=sharing)
