@@ -25,3 +25,5 @@ Este robô tem por objetivo acessar o site do Magazine Luiza, pesquisar por "Not
 
 ![WF Magazine Luiza 1](https://drive.google.com/file/d/1uObdkHu9DSvZHW_F1eDYHuuLUSwjQyEu/view?usp=sharing)
 ![WF Magazine Luiza 2](https://drive.google.com/file/d/1joqZXuXqseJqJwreuAlM3KEGFyFVdbc3/view?usp=sharing)
+
+>Obs: Caso as imagens acima não carregarem, acesse aqui: [Imagem 1](https://drive.google.com/file/d/1uObdkHu9DSvZHW_F1eDYHuuLUSwjQyEu/view?usp=sharing) | [Imagem 2](https://drive.google.com/file/d/1joqZXuXqseJqJwreuAlM3KEGFyFVdbc3/view?usp=sharing)
