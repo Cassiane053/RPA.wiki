@@ -20,3 +20,4 @@ Este robô não possui variáveis fixas.
 
 ![WF Email Urgente](https://drive.google.com/file/d/1r9hQgS4A3YIhdaUk05Qh9UdT-adSfnNm/view?usp=sharing)
 
+>Obs: Caso a imagem acima não carregue, acesse aqui: [Imagem 1](https://drive.google.com/file/d/1r9hQgS4A3YIhdaUk05Qh9UdT-adSfnNm/view?usp=sharing)
