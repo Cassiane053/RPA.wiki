@@ -27,3 +27,4 @@ Este robô tem por objetivo ler um arquivo em PDF, separar suas linhas, identifi
 
 ![WF PDF to Text](https://drive.google.com/file/d/1Y-gY5qhE8vgVlfoTI3T33SQzGJ02h5_T/view?usp=sharing)
 
+>Obs: Caso a imagem acima não carregue, acesse aqui: [Imagem 1](https://drive.google.com/file/d/1Y-gY5qhE8vgVlfoTI3T33SQzGJ02h5_T/view?usp=sharing)
