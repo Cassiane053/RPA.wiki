@@ -30,3 +30,5 @@ A leitura do arquivo é feita e então adicionado um desconto de 10% e sobrescre
 # Fluxo
 
 ![WF Desconto Livros](https://drive.google.com/file/d/1afA-LvtR1eKam9PQmPZjM151b2ZTVbwM/view?usp=sharing)
+
+>Obs: Caso a imagem acima não carregue, acesse aqui: [Imagem 1](https://drive.google.com/file/d/1afA-LvtR1eKam9PQmPZjM151b2ZTVbwM/view?usp=sharing)
