@@ -31,3 +31,5 @@ Dois arquivos são gerados ao final, um contendo o nome e notas dos alunos repro
 # Fluxo
 
 ![WF Aprovados e Reprovados](https://drive.google.com/file/d/1cbr2cDzi00RyO-uag4eb-GBXPMsU0mLU/view?usp=sharing)
+
+>Obs: Caso a imagem acima não carregue, acesse aqui: [Imagem 1](https://drive.google.com/file/d/1cbr2cDzi00RyO-uag4eb-GBXPMsU0mLU/view?usp=sharing)
