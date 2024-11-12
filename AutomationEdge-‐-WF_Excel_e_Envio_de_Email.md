@@ -32,3 +32,5 @@ Após a filtragem, o robô deve calcular o valor do salário base + o valor do b
 # Fluxo
 
 ![WF Excel e Email](https://drive.google.com/file/d/1-D6e9eDfx5heWsOXfbnQUz64OmErRIEc/view?usp=sharing)
+
+>Obs: Caso a imagem acima não carregue, acesse aqui: [Imagem 1](https://drive.google.com/file/d/1-D6e9eDfx5heWsOXfbnQUz64OmErRIEc/view?usp=sharing)
