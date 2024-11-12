@@ -20,3 +20,5 @@ Este robô não possui variáveis fixas.
 # Fluxo
 
 ![WF Notificacao GitHub](https://drive.google.com/file/d/1KuXoDIGArrynxxKxgiFPH3EnZ3qug8_b/view?usp=sharing)
+
+>Obs: Caso a imagem acima não carregue, acesse aqui: [Imagem 1](https://drive.google.com/file/d/1KuXoDIGArrynxxKxgiFPH3EnZ3qug8_b/view?usp=sharing)
